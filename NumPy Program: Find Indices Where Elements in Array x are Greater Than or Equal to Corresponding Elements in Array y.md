@@ -14,8 +14,6 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 import numpy as np
 

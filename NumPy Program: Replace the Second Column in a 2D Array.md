@@ -12,8 +12,6 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 import numpy as np
 

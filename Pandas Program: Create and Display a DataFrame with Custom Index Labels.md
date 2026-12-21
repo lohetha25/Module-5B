@@ -18,8 +18,6 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 
 ## 💻 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 import pandas as pd
 import numpy as np

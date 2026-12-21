@@ -18,8 +18,6 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 
 ## 💻 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 import pandas as pd
 

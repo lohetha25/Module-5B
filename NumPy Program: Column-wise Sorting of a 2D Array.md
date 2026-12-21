@@ -13,8 +13,6 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 import numpy as np
 
