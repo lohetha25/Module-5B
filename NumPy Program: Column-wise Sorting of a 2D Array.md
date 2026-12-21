@@ -12,8 +12,39 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
-Add code here
+
+*AI-assisted reference solution for learning and practice.*
+
+```python
+import numpy as np
+
+rows = int(input("Number of rows: "))
+cols = int(input("Number of columns: "))
+values = list(map(int, input("Enter elements: ").split()))
+array = np.array(values).reshape(rows, cols)
+sorted_array = np.sort(array, axis=0)
+print("Original array:")
+print(array)
+print("Sorted array:")
+print(sorted_array)
+```
 
 ## Output
 
+```text
+Number of rows: 3
+Number of columns: 2
+Enter elements: 9 2 3 8 5 1
+Original array:
+[[9 2]
+ [3 8]
+ [5 1]]
+Sorted array:
+[[3 1]
+ [5 2]
+ [9 8]]
+```
+
 ## Result
+
+Sorting with axis=0 sorts the entries independently within every column. Requires the relevant NumPy or Pandas package. The example assumes valid integer input and matching dimensions.

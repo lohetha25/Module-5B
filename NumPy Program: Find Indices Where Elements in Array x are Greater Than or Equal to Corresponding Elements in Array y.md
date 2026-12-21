@@ -14,8 +14,23 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-Add code here
+*AI-assisted reference solution for learning and practice.*
+
+```python
+import numpy as np
+
+x = np.array([3, 8, 5, 12, 4])
+y = np.array([4, 8, 3, 15, 4])
+indices = np.where(x >= y)[0]
+print("Indices:", indices)
+```
 
 ## Output
 
+```text
+Indices: [1 2 4]
+```
+
 ## Result
+
+The Boolean comparison selects equal or larger elements, and where returns their zero-based indices. Requires the relevant NumPy or Pandas package.
